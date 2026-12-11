@@ -89,7 +89,7 @@ def solve_case(items, cap):
     # cost model: pick the cheapest exact method for this case shape
     cost_cap = n * (cap + 1)
     cost_val = n * (total_v + 1)
-    cost_mitm = (1 << ((n + 1) // 2)) * 4 if n <= 40 else None
+    cost_mitm = (1 << ((n + 1) // 2)) * 24 if n <= 40 else None
     if cost_mitm is not None and cost_mitm <= cost_cap and cost_mitm <= cost_val:
         return mitm(usable, cap)
     if cost_cap <= cost_val:
